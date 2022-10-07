@@ -9,7 +9,7 @@ ComgongBOT-AdminPage Prototype
 ## 모듈 번들링
 ## 이메일 인증 페이지
 ## 인증 링크 페이지
-## Firebase 초기화 및 연동
+## Firebase SDK 초기화 및 연동
 - - -
 TMI
 ===
